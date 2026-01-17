@@ -78,3 +78,4 @@ void game(int difficulty) {
 
     printf("很遗憾，你用完了所有机会，正确答案是%d\n", target);
 }
+##
